@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ page_title }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-wrapper">
+            <a href="/" class="brand">CourseFlow</a>
+            <nav class="nav">
+                <a href="/">Home</a>
+                <a href="/courses">Courses</a>
+                <a href="/pricing">Pricing</a>
+                <a href="/contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <span class="eyebrow">Online Course Platform</span>
+                <h1>Learn Smarter Online</h1>
+                <p>Practical courses for students and professionals</p>
+                <a href="/courses" class="btn btn-primary">Browse Courses</a>
+            </div>
+        </section>
+
+        <section class="features-section">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Why learners choose us</h2>
+                    <p>Designed to help you build real skills with confidence.</p>
+                </div>
+                <div class="card-grid three-cols">
+                    <div class="feature-card">
+                        <div class="icon-badge">01</div>
+                        <h3>Expert Instructors</h3>
+                        <p>Learn from experienced professionals with practical teaching methods and industry insight.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="icon-badge">02</div>
+                        <h3>Flexible Learning</h3>
+                        <p>Study at your own pace with accessible lessons that fit your schedule and goals.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="icon-badge">03</div>
+                        <h3>Real Projects</h3>
+                        <p>Apply your knowledge through project-based learning that reflects real-world challenges.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

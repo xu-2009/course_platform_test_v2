@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ page_title }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-wrapper">
+            <a href="/" class="brand">CourseFlow</a>
+            <nav class="nav">
+                <a href="/">Home</a>
+                <a href="/courses" class="active">Courses</a>
+                <a href="/pricing">Pricing</a>
+                <a href="/contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-shell">
+        <section class="page-hero compact">
+            <div class="container">
+                <span class="eyebrow">Featured Course</span>
+                <h1>Python Programming</h1>
+                <p>Start from the fundamentals and build practical coding skills for real projects.</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container details-layout">
+                <div class="details-card">
+                    <h2>Course Overview</h2>
+                    <p>
+                        This course is designed for beginners and aspiring professionals who want to learn Python
+                        in a practical way. You will write code, solve problems, and create useful mini-projects
+                        while building a strong understanding of programming concepts.
+                    </p>
+                </div>
+
+                <div class="details-card">
+                    <h2>Course Syllabus</h2>
+                    <ul class="syllabus-list">
+                        {% for item in syllabus %}
+                        <li>{{ item }}</li>
+                        {% endfor %}
+                    </ul>
+                    <a href="/contact" class="btn btn-primary">Enroll Now</a>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

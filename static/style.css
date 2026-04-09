@@ -1,0 +1,357 @@
+:root {
+    --bg: #f5f7fb;
+    --surface: #ffffff;
+    --surface-2: #f0f4ff;
+    --text: #172033;
+    --muted: #667085;
+    --primary: #4f46e5;
+    --primary-dark: #3730a3;
+    --accent: #06b6d4;
+    --border: #e6eaf2;
+    --success-bg: #e8fff3;
+    --success-text: #137a4b;
+    --shadow: 0 12px 35px rgba(15, 23, 42, 0.08);
+    --radius: 18px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(180deg, #f8fbff 0%, #f5f7fb 100%);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: min(1120px, calc(100% - 32px));
+    margin: 0 auto;
+}
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(230, 234, 242, 0.9);
+}
+
+.nav-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 74px;
+}
+
+.brand {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--primary-dark);
+    letter-spacing: 0.3px;
+}
+
+.nav {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+
+.nav a {
+    color: var(--muted);
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.nav a:hover,
+.nav a.active {
+    color: var(--primary);
+}
+
+.hero {
+    padding: 100px 0 72px;
+    background:
+        radial-gradient(circle at top left, rgba(79, 70, 229, 0.18), transparent 34%),
+        radial-gradient(circle at top right, rgba(6, 182, 212, 0.15), transparent 28%);
+}
+
+.hero-content {
+    text-align: center;
+    padding: 60px 24px;
+}
+
+.eyebrow {
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 999px;
+    background: var(--surface-2);
+    color: var(--primary-dark);
+    font-size: 0.9rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.hero h1,
+.page-hero h1 {
+    margin: 0 0 14px;
+    font-size: clamp(2.4rem, 5vw, 4rem);
+    line-height: 1.1;
+    letter-spacing: -1px;
+}
+
+.hero p,
+.page-hero p {
+    margin: 0 auto 28px;
+    max-width: 720px;
+    color: var(--muted);
+    font-size: 1.1rem;
+}
+
+.page-shell {
+    padding-bottom: 60px;
+}
+
+.page-hero {
+    padding: 70px 0 20px;
+}
+
+.page-hero.compact .container {
+    text-align: center;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.section-heading h2 {
+    margin: 0 0 8px;
+    font-size: 2rem;
+}
+
+.section-heading p {
+    margin: 0;
+    color: var(--muted);
+}
+
+.features-section,
+.content-section {
+    padding: 24px 0 70px;
+}
+
+.card-grid {
+    display: grid;
+    gap: 24px;
+}
+
+.three-cols {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.feature-card,
+.course-card,
+.pricing-card,
+.details-card,
+.contact-form {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.feature-card,
+.course-card,
+.pricing-card,
+.details-card {
+    padding: 28px;
+}
+
+.icon-badge {
+    width: 48px;
+    height: 48px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    color: #fff;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.feature-card h3,
+.course-card h3,
+.pricing-card h3,
+.details-card h2 {
+    margin: 0 0 12px;
+}
+
+.feature-card p,
+.course-card p,
+.details-card p {
+    margin: 0;
+    color: var(--muted);
+}
+
+.btn {
+    display: inline-block;
+    border: none;
+    border-radius: 12px;
+    padding: 13px 20px;
+    font-weight: 700;
+    transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+    cursor: pointer;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    color: #fff;
+    box-shadow: 0 10px 24px rgba(79, 70, 229, 0.25);
+}
+
+.btn-secondary {
+    background: #eef2ff;
+    color: var(--primary-dark);
+}
+
+.course-card .btn,
+.pricing-card .btn,
+.details-card .btn {
+    margin-top: 18px;
+}
+
+.course-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.price {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--primary-dark);
+    margin-bottom: 18px;
+}
+
+.feature-list,
+.syllabus-list {
+    padding-left: 20px;
+    margin: 0;
+    color: var(--muted);
+}
+
+.feature-list li,
+.syllabus-list li {
+    margin-bottom: 10px;
+}
+
+.pricing-card.highlight {
+    border-color: rgba(79, 70, 229, 0.35);
+    background: linear-gradient(180deg, #ffffff 0%, #f7f8ff 100%);
+    transform: translateY(-6px);
+}
+
+.details-layout {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 24px;
+}
+
+.form-container {
+    max-width: 760px;
+}
+
+.contact-form {
+    padding: 28px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+input,
+textarea {
+    width: 100%;
+    border: 1px solid var(--border);
+    background: #fbfcfe;
+    border-radius: 12px;
+    padding: 14px 15px;
+    font-size: 1rem;
+    color: var(--text);
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus,
+textarea:focus {
+    border-color: rgba(79, 70, 229, 0.5);
+    box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.12);
+}
+
+.alert-success {
+    margin-bottom: 18px;
+    padding: 14px 18px;
+    border-radius: 14px;
+    background: var(--success-bg);
+    color: var(--success-text);
+    border: 1px solid rgba(19, 122, 75, 0.15);
+    font-weight: 700;
+}
+
+@media (max-width: 900px) {
+    .three-cols,
+    .details-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .pricing-card.highlight {
+        transform: none;
+    }
+}
+
+@media (max-width: 640px) {
+    .nav-wrapper {
+        flex-direction: column;
+        justify-content: center;
+        gap: 10px;
+        padding: 14px 0;
+    }
+
+    .nav {
+        gap: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        padding-top: 70px;
+    }
+
+    .hero-content,
+    .page-hero {
+        padding-left: 0;
+        padding-right: 0;
+    }
+}

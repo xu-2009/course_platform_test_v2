@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ page_title }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-wrapper">
+            <a href="/" class="brand">CourseFlow</a>
+            <nav class="nav">
+                <a href="/">Home</a>
+                <a href="/courses" class="active">Courses</a>
+                <a href="/pricing">Pricing</a>
+                <a href="/contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-shell">
+        <section class="page-hero compact">
+            <div class="container">
+                <span class="eyebrow">Explore Programs</span>
+                <h1>Course Catalog</h1>
+                <p>Choose from practical courses designed for modern learners.</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container">
+                <div class="card-grid three-cols">
+                    {% for course in courses %}
+                    <div class="course-card">
+                        <h3>{{ course.title }}</h3>
+                        <p>{{ course.description }}</p>
+                        <a href="{{ course.link }}" class="btn btn-secondary">{{ course.button }}</a>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
